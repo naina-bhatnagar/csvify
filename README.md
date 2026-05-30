@@ -4,6 +4,12 @@
 
 ---
 
+**Live Demo: https://csvify-ynpu.onrender.com***
+
+> Currently uses Flask's development server. Production deployment with Gunicorn is planned.
+
+---
+
 ## Features
 
 - **AI-Powered Generation:** Leverages the `gemini-3.5-flash` model to turn plain English descriptions into structured CSV data.
