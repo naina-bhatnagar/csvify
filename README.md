@@ -10,6 +10,14 @@
 
 ---
 
+https://github.com/user-attachments/assets/ec793bb9-6d53-4d81-8d2b-716877a137c3
+
+---
+
+<img width="1000" height="669" alt="csvify" src="https://github.com/user-attachments/assets/08480d95-54df-46ac-9045-ae53d29a1ce4" />
+
+---
+
 ## Features
 
 - **AI-Powered Generation:** Leverages the `gemini-3.5-flash` model to turn plain English descriptions into structured CSV data.
